@@ -1,3 +1,4 @@
+import json
 import logging
 from .config import FERNET
 
@@ -8,5 +9,5 @@ logging.basicConfig(
 )
 
 def audit_log(entry: dict):
-    encrypted = FERNET.encrypt(str(entry).encode()).decode()
+    encrypted = FERNET.encrypt(json.dumps(entry).encode()).decode()
     logging.info(f"ENCRYPTED_LOG: {encrypted}")

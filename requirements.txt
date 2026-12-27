@@ -1,6 +1,8 @@
-opencv-python
-numpy
-face_recognition
-faiss-cpu
-cryptography
-gradio
+opencv-python==5.1.0.95
+numpy==2.4.6
+dlib==20.0.1
+face_recognition==1.4.4
+faiss-cpu==1.16.1
+cryptography==51.0.1
+gradio==6.34.0
+python-dotenv==1.2.5
